@@ -40,11 +40,11 @@ In this mode, selecting vertices and edges removes them from the graph.
 
 ## 3) Data import/export
 
-The user should be able to import and export all the data from the program such that if data is exported and then imported in next program instance, the result is the same. This means that all the visual data about graph like colours need to be exported. Selected items need not be exported.
+The user should be able to import and export all the data from the program such that if data is exported and then imported in the next program instance, the result is the same. This means that all the visual data about the graph, such as colours need to be exported. Selected items need not be exported.
 
-The data should be importable both through file chooser and a textarea where the user can paste the data. Export should too be possible both into a file and preferably directly into the clipboard or into textarea.
+The data should be importable both through file chooser and a textarea where the user can paste the data. Export should too be possible both into a file and preferably directly into the clipboard or into a textarea.
 
-The program should also have persistent settings.
+The program should also have persistent settings, such as the one for accessibility mode.
 
 ## 4) Functionality for the visually impaired
 
