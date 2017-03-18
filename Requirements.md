@@ -1,4 +1,20 @@
-## 1)
+## 1) Visuals
+
+#### Vertices
+
+Vertices should have 2 colours, inner one and optional outside border (for highlighting of selected vertices).
+
+Values of vertices should be displayed, preferably in the interior, but exterior could also work.
+
+#### Edges
+
+Edges should have colours and their individual thickness. However, only 2 thicknesses should be required, one normal and one thicker for highlighting selected edge.
+
+Values of edges should also be displayed next to edges.
+
+---
+
+Values may overlap in both the edges and vertices, however it is preferable for it to be legible.
 
 ## 2) GraphGUI user modes
 
@@ -22,7 +38,13 @@ In this mode, the user can choose to alter the colour and value of edges/vertice
 
 In this mode, selecting vertices and edges removes them from the graph.
 
-## 3)
+## 3) Data import/export
+
+The user should be able to import and export all the data from the program such that if data is exported and then imported in next program instance, the result is the same. This means that all the visual data about graph like colours need to be exported. Selected items need not be exported.
+
+The data should be importable both through file chooser and a textarea where the user can paste the data. Export should too be possible both into a file and preferably directly into the clipboard or into textarea.
+
+The program should also have persistent settings.
 
 ## 4) Functionality for the visually impaired
 
