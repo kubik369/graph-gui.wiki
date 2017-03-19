@@ -2,7 +2,7 @@ We are using the [Google Java code style](https://google.github.io/styleguide/ja
 
 Code style is enforced by [Checkstyle](http://checkstyle.sourceforge.net/). If you notice any missing rules, either add them or contact kubik369.
 
-You can check the codestyle on your local machine by downloading [Checkstyle](http://downloads.sourceforge.net/project/checkstyle/checkstyle/7.6/checkstyle-7.6-all.jar) into root the project and executing this command:
+You can check the codestyle on your local machine by downloading [Checkstyle](http://downloads.sourceforge.net/project/checkstyle/checkstyle/7.6/checkstyle-7.6-all.jar) into the root of the project and executing this command:
 
 ```
 java -jar checkstyle-7.6-all.jar -c checkstyle.xml src/main/graphgui
