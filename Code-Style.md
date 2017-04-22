@@ -5,7 +5,7 @@ Code style is enforced by [Checkstyle](http://checkstyle.sourceforge.net/). If y
 You can check the codestyle on your local machine by downloading [Checkstyle](http://downloads.sourceforge.net/project/checkstyle/checkstyle/7.6/checkstyle-7.6-all.jar) into the root of the project and executing this command:
 
 ```
-java -jar checkstyle-7.6-all.jar -c checkstyle.xml src/main/graphgui
+java -jar checkstyle-7.6-all.jar -c checkstyle.xml src/main/java
 ```
 
 ### Javadoc
