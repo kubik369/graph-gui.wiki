@@ -19,12 +19,11 @@ public double getX() {
 }
 ```
 
-For multiline docs, do not use the first line starting with `/**`. If there are any `@params`, separate the method description and params with an empty line. However, subsequent params follow without any empty lines:
+For multiline docs, do not use the first line starting with `/**`:
 
 ```
 /**
  * Retrieves the X-coordinate of the vertex
- *
  * @return X-coordinate of the vertex
  */
 public double getX() {
