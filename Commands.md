@@ -15,6 +15,7 @@ Every command appends an appropriate message (success, failure, relevant informa
 * Move (int) _vertexId_ (double) _x_ (double) _y_) : Moves vertex with id vertexId _vertexId_ to new coordinates (_x_, _y_).
 * Deselect Edge : Deselects currently selected edge
 * Deselect Vertex : Deselects currently selected vertex
-* Run : Runs GraphAlgorithm().
+* Run : Runs controller.runGraphAlgorithm().
+* Dialog: Runs controller.runDialog().
 * Exit : Exits the application.
 * Help : TODO
