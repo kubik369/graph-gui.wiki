@@ -18,4 +18,4 @@ Every command appends an appropriate message (success, failure, relevant informa
 * Run : Runs controller.runGraphAlgorithm().
 * Dialog: Runs controller.runDialog().
 * Exit : Exits the application.
-* Help : TODO
+* Help : Displays help alert.
