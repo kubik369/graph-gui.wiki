@@ -6,6 +6,10 @@ Every command appends an appropriate message (success, failure, relevant informa
 * Add Edge (int) _from_ (int) _to_ : Adds an edge from the vertex with id _from_ to vertex with id _to_.
 * Select Vertex (int) _vertexId_ : Selects the vertex with id _vertexId_.
 * Select Edge (int) _from_ (int) _to_) : Selects edge with originId _from_ and destinationId _to_.
+* Edit Vertex (int) _vertexId_ (int) _value_: Sets the value of vertex with id _vertexId_ to _value_.
+* Edit Vertex (int) _vertexId_ (String) _color_: Sets the color of vertex with id _vertexId_ to _color_.
+* Edit Edge (int) _from_ (int) _to_ (int) _value_: Sets the value of edge with oridingId _from_ and destinationId _to_ to _value_.
+* Edit Edge (int) _from_ (int) _to_ (String) _color_: Sets the color of edge with oridingId _from_ and destinationId _to_ to _color_.
 * Remove Vertex (int) _vertexId_ : Removes the vertex with id _vertexId_.
 * Remove Edge (int) _from_ (int) _to_ : Removes edge with originId _from_ and destinationId _to_.
 * Move (int) _vertexId_ (double) _x_ (double) _y_) : Moves vertex with id vertexId _vertexId_ to new coordinates (_x_, _y_).
