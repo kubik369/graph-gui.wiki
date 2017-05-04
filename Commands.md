@@ -17,5 +17,4 @@ Every command appends an appropriate message (success, failure, relevant informa
 * Deselect Vertex : Deselects currently selected vertex
 * Run : Runs GraphAlgorithm().
 * Exit : Exits the application.
-* Edit (vertex,edge) (value,colorName): TODO
 * Help : TODO
